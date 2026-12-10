@@ -1,3 +1,5 @@
+> **Fork note (azjhf-dev):** pinned fork of playcanvas/supersplat for the BTO walkthrough demo (listing page + SuperSplat Viewer embed). Main tracks upstream; changes for the demo live in the separate demo site, not here. Viewer bundle used: `@playcanvas/supersplat-viewer` 1.44.0 (npm).
+
 # SuperSplat Editor
 
 [![Github Release](https://img.shields.io/github/v/release/playcanvas/supersplat)](https://github.com/playcanvas/supersplat/releases)
